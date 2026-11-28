@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-od_image_2-stage_fasterrcnn)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # OD_Image_2-Stage_FasterRCNN
 
 **FasterRCNN - Image track - training and test evaluation**
